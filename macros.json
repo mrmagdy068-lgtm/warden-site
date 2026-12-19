@@ -1,7 +1,9 @@
 {
   "title": "WARDEN",
   "subtitle": "مكتبة الأوامر والماكروز",
-  "categories": [],
+  "categories": [
+    "مم"
+  ],
   "macros": [],
   "categoryVideos": {}
 }
