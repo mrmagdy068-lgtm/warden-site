@@ -4,7 +4,14 @@
   "categories": [
     "مم"
   ],
-  "macros": [],
+  "macros": [
+    {
+      "id": "4b0103c6-0aa3-47fd-aa2d-b62a61650cc1",
+      "title": "زز",
+      "category": "مم",
+      "body": "زز"
+    }
+  ],
   "categoryVideos": {
     "مم": {
       "type": "file",
