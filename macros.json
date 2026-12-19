@@ -5,5 +5,11 @@
     "مم"
   ],
   "macros": [],
-  "categoryVideos": {}
+  "categoryVideos": {
+    "مم": {
+      "type": "file",
+      "path": "videos/1797685911354-fc267d890d1ae27fa87e328ada65048e.mp4",
+      "url": "https://raw.githubusercontent.com/mrmagdy068-lgtm/warden-site/main/videos/1797685911354-fc267d890d1ae27fa87e328ada65048e.mp4"
+    }
+  }
 }
